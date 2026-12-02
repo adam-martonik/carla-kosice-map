@@ -121,7 +121,7 @@ class Signs(unittest.TestCase):
             {"id": "1", "lon": lon, "lat": lat, "value": "regulatory--stop--g1", "type": "traffic_sign", "direction": 270},
             # 50 km/h left of road A facing east -> west-bound traffic -> '-'
             {"id": "2", "lon": lon2, "lat": lat2, "value": "regulatory--maximum-speed-limit-50--g1",
-             "type": "traffic_sign", "direction": 90},
+             "type": "trafficsign", "direction": 90},
             {"id": "3", "lon": lon2, "lat": lat2, "value": "complementary--something--g1", "type": "traffic_sign",
              "direction": 90},
             {"id": "4", "lon": lon2, "lat": lat2, "value": "object--traffic-light--general-upright", "type": "point",

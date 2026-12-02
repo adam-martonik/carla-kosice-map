@@ -115,7 +115,8 @@ def classify(features: list[dict], mapping: dict) -> tuple[list[dict], dict]:
     rules = [(re.compile(r["pattern"]), r) for r in mapping["signs"]]
     obs, unmapped = [], defaultdict(int)
     for f in features:
-        if f.get("type") != "traffic_sign":
+        # the API returns "trafficsign" (docs say traffic_sign); points come as mvd_fast / panoptic
+        if (f.get("type") or "").replace("_", "") != "trafficsign":
             continue
         for rx, rule in rules:
             m = rx.search(f["value"])
