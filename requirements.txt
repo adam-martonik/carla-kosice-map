@@ -1,0 +1,5 @@
+eclipse-sumo>=1.20   # netconvert (OSM -> OpenDRIVE)
+pyproj>=3.6
+shapely>=2.0
+requests>=2.31
+# CARLA python API (carla==<your server version>) is needed only for carla_tools/

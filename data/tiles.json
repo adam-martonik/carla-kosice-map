@@ -1,0 +1,30 @@
+{
+ "tiles": {
+  "r10c08": {
+   "status": "built",
+   "updated": "2026-12-02T22:19:47Z",
+   "osm_kb": 1111,
+   "mapillary_features": null,
+   "region": "centrum"
+  },
+  "r10c09": {
+   "status": "built",
+   "updated": "2026-12-02T22:19:47Z",
+   "osm_kb": 1064,
+   "mapillary_features": null,
+   "region": "centrum"
+  }
+ },
+ "regions": {
+  "centrum": {
+   "tiles": [
+    "r10c08",
+    "r10c09"
+   ],
+   "roads": 5193,
+   "traffic_lights": 91,
+   "signs": 108,
+   "built": "2026-12-02T23:19:47"
+  }
+ }
+}

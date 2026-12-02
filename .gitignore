@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+# raw downloads and build outputs are reproducible from the cache scripts
+data/cache/
+output/

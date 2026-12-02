@@ -1,0 +1,22 @@
+{
+  "name": "kosice",
+  "comment": "Bounding box covering the whole city of Kosice (incl. Saca, Kavecany, Barca, Myslava). Tiles are 0.010 deg lat x 0.015 deg lon (~1.1 x 1.1 km).",
+  "bbox": [21.125, 48.615, 21.375, 48.795],
+  "tile_dlat": 0.010,
+  "tile_dlon": 0.015,
+  "origin": [21.2581, 48.7203],
+  "osm_buffer_m": 150,
+  "overpass_urls": [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter"
+  ],
+  "mapillary_cell_deg": 0.005,
+  "mapillary_min_last_seen": "2019-01-01T00:00:00Z",
+  "highway_types": [
+    "motorway", "motorway_link", "trunk", "trunk_link", "primary", "primary_link",
+    "secondary", "secondary_link", "tertiary", "tertiary_link", "unclassified",
+    "residential", "living_street", "service"
+  ],
+  "exclude_service": ["parking_aisle", "driveway", "drive-through", "emergency_access"],
+  "include_tram": true
+}
