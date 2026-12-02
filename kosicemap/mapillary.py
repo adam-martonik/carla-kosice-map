@@ -32,7 +32,7 @@ def token() -> str | None:
     if env.exists():
         for line in env.read_text(encoding="utf-8").splitlines():
             if line.strip().startswith("MAPILLARY_TOKEN="):
-                return line.split("=", 1)[1].strip().strip('"\'')
+                return line.split("=", 1)[1].strip().strip('"\'') or None
     return None
 
 
